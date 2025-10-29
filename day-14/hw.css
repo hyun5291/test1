@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    color: #4f4f4f;
+}
+main {
+}
+.add {
+    margin-bottom: 0.8rem;
+    padding-top: 2rem;
+    width: 448px;
+    height: 58px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+.add input {
+    border: none;
+    border-bottom: solid 2px gray;
+    outline: none;
+    font-size: 1rem;
+    padding-bottom: 0.3rem;
+    /* width: 88%; */
+    flex: 1;
+}
+
+.add button {
+    background-color: #4f4f4f;
+    border-radius: 6px;
+    border: white;
+    width: 8%;
+    height: 99%;
+    cursor: pointer;
+    color: white;
+    font-size: 1.5rem;
+}
+.list {
+    border: 1px solid gray;
+    border-radius: 1rem;
+    margin-bottom: 0.5rem;
+    padding: 1rem;
+    font-size: 1rem;
+    width: 448px;
+    height: 58px;
+    display: flex;
+    justify-content: space-between;
+}
+.list_checked {
+    text-decoration: line-through;
+}
+.list_btn {
+    cursor: pointer;
+}
+.remain {
+    border-radius: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    width: 448px;
+    font-style: italic;
+}
+.remain_last {
+    color: #a8a8a8;
+}

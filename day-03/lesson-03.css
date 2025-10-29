@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+body {
+    border: 1px solid red;
+    padding: 50px;
+}
+.flex-container {
+    /* display: flex; */
+
+    /* flex-direction 
+    기본값 row 왼쪽에서 오른쪽~
+    row-reverse 오른쪽에서 왼쪽
+    column 위에서아래
+    column-reverse 아래에서 위*/
+    /* flex-direction: row; */
+
+    width: 510px;
+    display: flex;
+    /* flex-direction: row-reverse; */
+
+    /* gap속성은 반드시  */
+    /* display의 flex 혹은 grid속성이잇을때만 */
+    gap: 8px;
+
+    flex-wrap: wrap-reverse;
+}
+
+.flex-container div {
+    width: 200px;
+    height: 300px;
+
+    /* background-color: black; */
+    /* color: white; */
+}

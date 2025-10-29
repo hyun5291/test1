@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+.page {
+    padding-left: 15%;
+    padding-right: 15%;
+}
+.btn_download {
+    float: right;
+    font-family: Arial, sans-serif; /* 글꼴 */
+    color: white; /* 글자 색상 */
+    background-color: #ff6600; /* 배경색 */
+    border: 1px solid #888; /* 테두리 */
+    border-radius: 6px; /* 모서리 둥글게 */
+    width: 98px; /* 너비 */
+    height: 32px;
+    padding-top: 3px;
+    text-align: center;
+}
+.mh2 {
+    padding-left: 25%;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.ser {
+    display: flex; /* 가로 정렬 */
+    /* 요소 간 간격 */
+    /* gap: 10px;  */
+    align-items: center;
+    padding-left: 25%;
+}
+.ser_span {
+    padding-left: 220px;
+}
+.ser2 {
+    font-weight: 100;
+    padding-left: 25%;
+    margin-bottom: 30px;
+}
+.ser2 a {
+    font-weight: 500;
+}
+
+.sel1 {
+    font-size: 16px; /* 글자 크기 */
+    font-family: Arial, sans-serif; /* 글꼴 */
+    color: black; /* 글자 색상 */
+    background-color: #fff; /* 배경색 */
+    border: 1px solid #888; /* 테두리 */
+    border-radius: 6px; /* 모서리 둥글게 */
+    padding: 10px; /* 안쪽 여백 */
+    width: 200px; /* 너비 */
+    height: 40px;
+    margin-right: 20px;
+}
+.sel2 {
+    font-size: 16px; /* 글자 크기 */
+    font-family: Arial, sans-serif; /* 글꼴 */
+    color: white; /* 글자 색상 */
+    background-color: black; /* 배경색 */
+    border: 1px solid #888; /* 테두리 */
+    border-radius: 6px; /* 모서리 둥글게 */
+    padding: 10px; /* 안쪽 여백 */
+    width: 200px; /* 너비 */
+    height: 40px;
+}
+
+.input1 {
+    width: 250px; /* 가로 크기 */
+    height: 40px; /* 세로 크기 */
+    padding: 8px 12px; /* 내부 여백 */
+    font-size: 16px; /* 글자 크기 */
+    color: #333; /* 글자 색 */
+    background-color: #fff; /* 배경색 */
+    border: 1px solid #ccc; /* 테두리 */
+    border-radius: 6px; /* 모서리 둥글게 */
+    box-sizing: border-box; /* padding 포함 크기 계산 */
+}
+.nav1 {
+    display: flex;
+    gap: 10px;
+    padding-left: 12%;
+}
+.nav1 > div {
+    width: 115px;
+    height: 105px;
+    background-color: #393d46;
+    padding-top: 5px;
+    padding-left: 5px;
+    border-radius: 8px;
+    cursor: pointer; /* 마우스 올리면 손가락 모양 */
+}
+.nav_div {
+    padding-top: 15px;
+    padding-left: 5px;
+    background-color: #393d46;
+}
+
+.loc_sec {
+    margin-top: 20px;
+}
+.loc_div {
+    padding-left: 10%;
+}
+.loc_btn {
+    display: inline-block; /* 블록 대신 인라인 블록으로 */
+    width: 98px;
+    background-color: #393d46; /* 배경색 */
+    color: #fff; /* 글자색 */
+    border-radius: 6px; /* 둥근 모서리 */
+    cursor: pointer; /* 마우스 올리면 손가락 모양 */
+    text-align: center; /* 텍스트 가운데 */
+    font-size: 1rem;
+}
+
+footer {
+    margin-top: 30px;
+}
+.foot_div {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.foot_div > section {
+    margin-right: 30%;
+}
+.foot_div > section > div {
+    display: flex;
+}
+
+.footer_nav {
+    display: flex;
+    flex-wrap: wrap;
+    width: 830px;
+}
+.footer_nav > div {
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+.foot_last {
+    font-size: 0.8rem;
+
+    border-top: 1px solid gray; /* 위쪽만 선 */
+    border-right: none; /* 나머지는 없음 */
+    border-bottom: none;
+    border-left: none;
+}

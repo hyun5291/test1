@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Margin vs Padding 예제</title>
+        <style>
+            .container {
+                background-color: #f0f0f0; /* 회색 배경: 컨테이너 영역 표시 */
+
+                gap: 20px; /* flex 아이템 사이 간격 */
+            }
+
+            .box-margin {
+                background-color: #ff9999; /* 빨간색 박스 */
+                margin: 20px; /* 외부 여백 */
+                padding: 10px; /* 내부 여백 */
+                border: 2px solid #990000; /* 테두리 */
+            }
+
+            .box-padding {
+                background-color: #99ccff; /* 파란색 박스 */
+                padding: 20px; /* 내부 여백 */
+                border: 2px solid #003366; /* 테두리 */
+                margin: 10px; /* 외부 여백 */
+            }
+        </style>
+    </head>
+    <body>
+        <h2>Margin vs Padding 예제</h2>
+
+        <div class="container">
+            <div class="box-margin">Margin: 박스 바깥 여백</div>
+
+            <div class="box-padding">Padding: 박스 안쪽 여백</div>
+        </div>
+    </body>
+</html>

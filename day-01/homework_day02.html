@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>(과제용)시맨틱 태그는 왜 필요한가?</title>
+        <link rel="stylesheet" href="./homework_day02.css" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Cute+Font&family=Gowun+Dodum&display=swap" rel="stylesheet" />
+    </head>
+    <body>
+        <header>
+            <h1>시맨틱 태그를 잘 활용해야 잘 만들어진 웹사이트이다?</h1>
+        </header>
+
+        <div class="container">
+            <main>
+                <h2>HTML태그는 시맨틱 태그와 비시맨틱 태그로 나뉘어져 있습니다.</h2>
+                <section>
+                    <dl>
+                        <dt>시맨틱 태그</dt>
+                        <dd>
+                            시맨틱(semantic)이란 사전적인 의미로는 "의미의, 어의의, 의미론적인" 이라는 뜻을 가지고 있습니다. <br />
+                            시맨틱 태그에 따라서 글씨의 css 스타일이 바뀌지만 단순히 외형만 바뀌는것 이상으로 그 사이트에서의 <br />
+                            주제나 목적 또는 해당 컨텐츠의 의도를 포함할 수 있습니다. 쉽게 말해 해당 웹사이트의 내용을 구조화 <br />
+                            하기에 좀더 편하게 해준다 라고 볼 수 있습니다. <del>그냥 크롤링하기 편해서?</del>
+                            <ul>
+                                <li>header, body, footer 와같은 기본적으로 전체적인 틀을 구성하는 태그</li>
+                                <li>main, nav, article, section, aside와 같은 해당 컨텐츠의 성격을 나타내는 태그</li>
+                                <li>em, strong과 같은 텍스트 부분 강조의미를 가지는 태그</li>
+                            </ul>
+                        </dd>
+                    </dl>
+                </section>
+
+                <section>
+                    <dl>
+                        <dt>비시맨틱 태그</dt>
+                        <dd>
+                            단순히 화면에 보이는 구조를 만들기 위한 태그로, 내용의 의미를 나타내지 않습니다.
+                            <ul>
+                                <li>div, span와 같은 문서의 레이아웃 디자인에 필요한 태그</li>
+                                <li>b, i, img 같은 단순히 외형적인 변화에 필요한 태그</li>
+                            </ul>
+                        </dd>
+                    </dl>
+                </section>
+            </main>
+
+            <aside>
+                <section>
+                    <h4 class="ash4_1">시맨틱 태그는 검색엔진에 의한 상위노출에 도움이 될까?</h4>
+                    순수하게 똑같은 두 웹사이트가 있고, 하나는 시맨틱 태그를 잘활용한 사이트 A와 잘 활용하지 못한 사이트 B가 있다면 <br />
+                    잘 활용한 사이트 A가 좀 더 상위노출에 도움이 된다고 한다.
+                </section>
+
+                <section>
+                    <h4>블럭 요소(Block Element)와 인라인 요소(Inline Element)?</h4>
+                    css style표시는 각각 display: block; // display: inline; 이며, <br />
+                    div는 기본속성으로 display: block;을 가지고 있고, <br />
+                    span은 기본속성으로display: inline;을 가지고 있다.
+                    <dl>
+                        <dt>블럭 요소(Block Element) 예></dt>
+                        <dd>
+                            <div>div1</div>
+                            <div>div2</div>
+                        </dd>
+                    </dl>
+                    <dl>
+                        <dt>인라인 요소(Inline Element) 예></dt>
+                        <dd>
+                            <span>span1</span>
+                            <span>span2</span>
+                            <label for="">label 1</label>
+                            <label for="">label 2</label>
+                        </dd>
+                    </dl>
+                </section>
+            </aside>
+        </div>
+
+        <footer>------footer-------</footer>
+    </body>
+</html>

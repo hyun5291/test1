@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+            // var user = {
+            //     name: "a",
+            //     gender: "male",
+            // };
+            // var changeName = function (user, newName) {
+            //     var newUser = user;
+            //     newUser.name = newName;
+            //     return newUser;
+            // };
+            // console.log(user);
+
+            // var user2 = changeName(user, "BBBBBBBBBBBB");
+
+            // if (user !== user2) {
+            //     console.log("틀려");
+            // } else {
+            //     console.log("같아");
+            // }
+
+            // if (user === user2) {
+            //     console.log("같다니깐");
+            // }
+
+            // console.log(user);
+
+            // console.log(user2);
+
+            // for (let a = 0; a < 10; a++) {
+            //     console.log(a);
+            // }
+
+            // let foods = ["떡볶이", "김밥", "치킨"];
+            // for (const a of foods) {
+            //     console.log(a);
+            // }
+
+            let user3 = {
+                name: "홍길동",
+                age: 28,
+                job: ["개발자", "사업가"],
+            };
+
+            for (const k in user3) {
+                // console.log(k, ":", user3[k]);
+                console.log(k);
+                if (k == "job") {
+                    console.log("잡이요");
+                    for (const dd of user3[k]) {
+                        console.log(dd);
+                    }
+                } else {
+                    console.log("잡아니요");
+                    console.log(k, ":", user3[k]);
+                }
+            }
+        </script>
+    </body>
+</html>

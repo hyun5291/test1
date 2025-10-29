@@ -1,0 +1,74 @@
+body {
+    font-family: "Gowun Dodum", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(243, 239, 239);
+}
+.container {
+    display: flex; /* 자식 요소들을 한 줄로 배치 */
+
+    width: 100%;
+
+    /* 화면 전체 너비 */
+    /* width: 100vw;  */
+
+    /* 화면 전체 높이 */
+    /* height: 100vh; */
+
+    gap: 0.5rem; /* flex 아이템 사이 간격 */
+
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header {
+    background-color: lightblue;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: lightgray;
+}
+
+main {
+    background-color: rgb(165, 224, 165);
+    flex: 6; /* 7 비율 */
+}
+
+aside {
+    flex: 4; /* 3 비율 */
+}
+
+aside section {
+    background-color: rgb(226, 226, 183);
+}
+
+aside h4 {
+    margin: 0;
+}
+
+aside section {
+    margin-bottom: 0.5rem;
+}
+aside section:last-child {
+    margin-bottom: 0px;
+}
+
+aside section:last-child dl {
+    margin-block-end: 0px;
+}
+
+dt {
+    font-style: italic;
+}
+
+main dt {
+    font-weight: bold;
+}
+
+footer {
+    background-color: lightpink;
+}

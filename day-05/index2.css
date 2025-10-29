@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: "Noto Sans KR", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    color: white;
+}
+
+.page {
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    background: linear-gradient(to bottom, #536da2, #5c76ab);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+}
+
+.header {
+    /* width 값이 최대 1240px */
+    width: 100%;
+    max-width: 1240px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* margin-bottom: 100px; */
+    border: 1px solid #ff6600;
+}
+
+.header__logo {
+    height: 36px;
+}
+
+.header__button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: #ff6600;
+    font-weight: 500;
+    color: white;
+}
+.main {
+    width: 100%;
+    max-width: 1240px;
+    /* height: 100px; */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background-color: orange; */
+    border: 1px solid #ff6600;
+}
+
+.main__banner {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ff6600;
+}
+.main__banner > .icon {
+    width: 36px;
+    margin-top: 5px;
+}
+.main__banner > .text {
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.main__search {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    /* background-color: green; */
+    border: 1px solid #ff6600;
+}
+
+.dialog-btn {
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    width: 104px;
+    height: 48px;
+    display: flex;
+
+    align-items: center;
+    font-size: 22px;
+}
+.dialog-btn > p {
+    color: black;
+}
+.dialog-btn__img {
+    height: 32px;
+}
+
+.main__search__box > .top {
+    border: 1px solid gray;
+    border-radius: 20px;
+    height: 48px;
+    padding: 6px;
+    display: flex;
+    justify-content: space-between;
+}
+.main__search__box > .top > .top_1 {
+    display: flex;
+}
+
+.main__search__box > .top > .top_1 > select {
+    font-size: 22px;
+    border: none;
+    background-color: black;
+}
+
+.main__search__box > .top > .top_1 > input {
+    font-size: 22px; /* 원하는 크기 */
+    color: gray;
+    border: none;
+    border-left: 1px solid gray;
+    padding-left: 10px;
+    margin-left: 10px;
+    background-color: black;
+}
+.main__search__box > .top > .top_1 > input::placeholder {
+    font-size: 22px; /* 원하는 크기 */
+    color: gray;
+    border: none;
+    background-color: black;
+}
+
+.main__search__box > .top > button {
+    border: none;
+    background-color: black;
+    margin-top: 2px;
+}
+
+.main__search__box > .bottom {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.main__nav1 {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    border: 1px solid #ff6600;
+}
+.main__nav1 > div {
+    width: 115px;
+    height: 105px;
+    background-color: #393d46;
+    padding-top: 5px;
+    padding-left: 5px;
+    border-radius: 10px;
+    cursor: pointer; /* 마우스 올리면 손가락 모양 */
+}
+.ico-div {
+    padding-top: 20px;
+    padding-left: 5px;
+    background-color: #393d46;
+}
+.loc_sec {
+    margin-top: 20px;
+}
+.loc_div {
+    border: 1px solid #ff6600;
+}
+.loc_sec {
+    display: flex;
+    gap: 10px;
+}
+.loc_btn {
+    display: inline-block; /* 블록 대신 인라인 블록으로 */
+    width: 70px;
+    height: 40px;
+    padding: 10px;
+    background-color: #393d46; /* 배경색 */
+    color: #fff; /* 글자색 */
+    border-radius: 20px; /* 둥근 모서리 */
+    cursor: pointer; /* 마우스 올리면 손가락 모양 */
+    text-align: center; /* 텍스트 가운데 */
+    font-size: 0.8rem;
+}
+
+.footer {
+    width: 100%;
+    max-width: 1240px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    margin-top: 20px;
+
+    border: 1px solid #ff6600;
+}
+
+.footer__div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+
+    border: 1px solid #ff6600;
+}
+.footer__div > section {
+    border: 1px solid #ff6600;
+}
+
+.footer__div > section > img {
+    height: 36px;
+}
+.footer__div > section > div {
+    display: flex;
+    align-items: center;
+}
+
+.insta {
+    margin-top: 4px;
+}
+
+.footer__nav {
+    display: flex;
+    width: 60%;
+    flex-wrap: wrap;
+    /* width: 830px; */
+    border: 1px solid #ff6600;
+}
+.footer__nav > div > a {
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+.footer__nav > div {
+    /* border: 1px solid white; */
+    display: flex;
+    flex-direction: column;
+
+    width: 160px;
+}
+
+.footer__last {
+    font-size: 0.8rem;
+
+    border-top: 1px solid gray; /* 위쪽만 선 */
+    border-right: none; /* 나머지는 없음 */
+    border-bottom: none;
+    border-left: none;
+
+    padding-top: 10px;
+}

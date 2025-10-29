@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Custom Drag Cursor</title>
+        <style>
+            li {
+                cursor: grab;
+                user-select: none; /* 선택 방지 */
+            }
+            .item.dragging {
+                opacity: 0.5;
+                background-color: #eee;
+                cursor: grabbing;
+                position: relative;
+            }
+        </style>
+    </head>
+    <body>
+        <ul id="list">
+            <li class="item">111111111111</li>
+            <li class="item">222222222222</li>
+            <li class="item">333333333333</li>
+        </ul>
+
+        <script>
+            const list = document.getElementById("list");
+            let draggingItem = null;
+            let offsetY = 0;
+
+            // mousedown으로 드래그 시작
+            list.addEventListener("mousedown", (e) => {
+                if (!e.target.classList.contains("item")) return;
+                draggingItem = e.target;
+                draggingItem.classList.add("dragging");
+
+                // 마우스와 아이템 상단 간 거리 저장
+                offsetY = e.clientY - draggingItem.getBoundingClientRect().top;
+
+                // 드래그 중 마우스 이동 처리
+                document.addEventListener("mousemove", onMouseMove);
+                document.addEventListener("mouseup", onMouseUp);
+            });
+
+            // 마우스 이동 시
+            function onMouseMove(e) {
+                if (!draggingItem) return;
+
+                // 리스트 안에서 절대 위치로 이동
+                const afterElement = getDragAfterElement(list, e.clientY);
+                if (afterElement == null) {
+                    list.appendChild(draggingItem);
+                } else {
+                    list.insertBefore(draggingItem, afterElement);
+                }
+            }
+
+            // 마우스 떼면 드래그 종료
+            function onMouseUp() {
+                if (!draggingItem) return;
+                draggingItem.classList.remove("dragging");
+                draggingItem = null;
+
+                document.removeEventListener("mousemove", onMouseMove);
+                document.removeEventListener("mouseup", onMouseUp);
+            }
+
+            // 마우스 위치 기준으로 아이템 찾기
+            function getDragAfterElement(container, y) {
+                const draggableElements = [...container.querySelectorAll(".item:not(.dragging)")];
+
+                return draggableElements.reduce(
+                    (closest, child) => {
+                        const box = child.getBoundingClientRect();
+                        const offset = y - box.top - box.height / 2;
+                        if (offset < 0 && offset > closest.offset) {
+                            return { offset: offset, element: child };
+                        } else {
+                            return closest;
+                        }
+                    },
+                    { offset: Number.NEGATIVE_INFINITY }
+                ).element;
+            }
+        </script>
+    </body>
+</html>

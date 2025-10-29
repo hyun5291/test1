@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>레이아웃테스트</title>
+        <style>
+            .container {
+                display: flex;
+                gap: 20px; /* flex 아이템 사이 간격 */
+                padding: 20px; /* 컨테이너 안쪽 여백 */
+            }
+
+            main {
+                flex: 7;
+                background-color: #f0a0a0;
+                padding: 20px; /* 내부 여백 */
+            }
+
+            aside {
+                flex: 3;
+                background-color: #a0c0f0;
+                padding: 20px; /* 내부 여백 */
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <main>Main 영역</main>
+            <aside>Aside 영역</aside>
+        </div>
+
+        <div style="background-color: lightblue; margin-bottom: 10px">margin-bottom: 10px</div>
+        <div style="background-color: lightblue; margin-top: 0px">margin-top: 10px</div>
+    </body>
+</html>
